@@ -1,7 +1,7 @@
 {
   "name": "llmref",
   "description": "Connect to LLM Reference (llmref.org) for versioned, model-ready documentation and semantic search, with a skill that teaches the tool flow.",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "author": {
     "name": "Reclear.io",
     "url": "https://reclear.io"

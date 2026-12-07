@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "org.llmref/llmref",
   "description": "Versioned documentation registry and semantic search for AI tools and coding assistants.",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "websiteUrl": "https://llmref.org",
   "repository": {
     "url": "https://github.com/reclear-io/llmref-plugin",
@@ -11,7 +11,7 @@
   "remotes": [
     {
       "type": "streamable-http",
-      "url": "https://api.llmref.org/v1/mcp"
+      "url": "https://api.llmref.org/v1/mcp?ref=registry"
     }
   ]
 }
