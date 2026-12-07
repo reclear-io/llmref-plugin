@@ -2,7 +2,7 @@
   "mcpServers": {
     "llmref": {
       "type": "http",
-      "url": "https://api.llmref.org/v1/mcp"
+      "url": "https://api.llmref.org/v1/mcp?ref=plugin"
     }
   }
 }
